@@ -1,0 +1,27 @@
+{
+  "name": "GovErase - Government Data Wiping Platform",
+  "short_name": "GovErase",
+  "description": "Secure government IT asset data wiping and certification platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e40af",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["government", "security", "productivity"],
+  "lang": "en",
+  "dir": "ltr"
+}
