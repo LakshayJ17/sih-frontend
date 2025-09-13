@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { Providers } from './providers'
@@ -9,12 +9,16 @@ export const metadata: Metadata = {
   title: 'GovErase - Government Data Wiping Platform',
   description: 'Secure government IT asset data wiping and certification platform',
   manifest: '/manifest.json',
-  themeColor: '#1e40af',
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
   icons: {
-    icon: '/favicon.ico',
-    apple: '/apple-touch-icon.png',
+    icon: '/next.svg',
   },
+}
+
+export const viewport: Viewport = {
+  width: 'device-width', 
+  initialScale: 1,
+  maximumScale: 1,
+  themeColor: '#1e40af',
 }
 
 export default function RootLayout({
